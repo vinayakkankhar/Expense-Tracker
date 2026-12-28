@@ -14,9 +14,11 @@ Automatically load previously saved records
 <br>
 PROJECT structure 
 <br>
+```text
 Expense-Tracker/
 │
 ├── main.py
 ├── expenses.json
 ├── .gitignore
 └── README.md
+```
