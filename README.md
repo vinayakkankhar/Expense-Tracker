@@ -1,5 +1,11 @@
 # Expense-Tracker
-__features__
+<br>
+
+A simple Python-based personal expense tracking application that helps users record, manage, and monitor their daily expenses.
+<br>
+
+__FEATURES__
+<br>
 Add new expenses
 <br>
 View all recorded expenses
@@ -12,8 +18,10 @@ Save expense records using JSON
 <br>
 Automatically load previously saved records
 <br>
-PROJECT structure 
+
 <br>
+PROJECT STRUCTURE
+
 ```text
 Expense-Tracker/
 │
