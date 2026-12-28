@@ -81,7 +81,10 @@ def add_income():
 
     except ValueError:
         return "Invalid income amount.", 400
-
+@app.route("/clear_expenses", methods=["POST"])
+def clear_expenses():
+    save_data([])
+    return redirect(url_for("home"))
 
 if __name__ == "__main__":
     app.run(debug=True)
